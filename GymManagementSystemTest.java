@@ -17,7 +17,7 @@ public class GymManagementSystemTest {
     public void setUp() {
         instance = new GymManagementSystem();
     }
-
+//Testing Function 1
     @Test //Normal flow for Func.1
     public void testCalculateSubscriptionPriceValid() {
         int months = 3;
@@ -33,7 +33,7 @@ public class GymManagementSystemTest {
     public void testCalculateSubscriptionPriceInvalidPlan() {
         instance.calculateSubscriptionPrice(5, 600.0, 10.0);
     }
-
+//Testing Funcion 2
     @Test //Normal flow for Func.2 (if within 24hours)
     public void testCalculateRefundWithin24H() {
         double originalPayment = 300.0;
@@ -54,7 +54,7 @@ public class GymManagementSystemTest {
 
         assertEquals(expectedResult, result, 0.001);
     }
-
+//Testing Function 3
     @Test //Normal flow for Func.3 (2 sessions per week)
     public void testCalculatePrivateTrainingCost_TwoSessions() {
         double result = instance.calculatePrivateTrainingCost(2);
@@ -74,7 +74,7 @@ public class GymManagementSystemTest {
     public void testCalculatePrivateTrainingCost_InvalidSessions() {
         instance.calculatePrivateTrainingCost(1);
     }
-
+//Testing Function 4
     @Test //Normal flow for Func.4 (valid coach ID)
     public void testGetAssignedMembersList() {
         Member member1 = new Member(
