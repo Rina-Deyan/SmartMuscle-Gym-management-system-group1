@@ -33,12 +33,12 @@ public class PrivateTraining {
         return totalCost;
     }
 
-    public int getWeeklySessions() {
-        return weeklySessions;
-    }
-
     public Member getMember() {
         return member;
+    }
+
+    public int getWeeklySessions() {
+        return weeklySessions;
     }
 
     public String getCoachID() {
