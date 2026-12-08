@@ -1,3 +1,4 @@
+//MemberClass
 package com.mycompany.gymmanagementsystem;
 
 public class Member {
