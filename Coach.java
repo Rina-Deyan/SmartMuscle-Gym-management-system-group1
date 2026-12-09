@@ -2,7 +2,7 @@ package org.example;
 
 import java.util.ArrayList;
 import java.util.List;
-
+//Coach Class
 public class Coach {
 
     private String coachID;
