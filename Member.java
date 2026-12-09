@@ -1,3 +1,4 @@
+// Reviewed
 package org.example;
 
 public class Member {
@@ -30,7 +31,7 @@ public class Member {
     public boolean isActive() {
         return isActive;
     }
-
+// Same as isActive(), kept for clarity
     public boolean verifyActiveStatus() {
         return isActive;
     }
